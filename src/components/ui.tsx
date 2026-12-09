@@ -13,7 +13,7 @@ export function Header({ route }: { route: string }) {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-ivory/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
-        <a href="#/" className="font-serif text-2xl">Skin<span className="text-coral">Wise</span></a>
+        <a href="#/" className="font-serif text-2xl">Skin<span className="text-sage">Wise</span></a>
         <nav className="hidden gap-1 lg:flex">{NAV.map(([p, l]) => link(p, l, 'rounded-full px-4 py-2 text-sm'))}</nav>
         <div className="flex items-center gap-2"><button onClick={toggle} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} className="cursor-pointer rounded-full p-2 hover:bg-beige">{dark ? <Sun size={20} /> : <Moon size={20} />}</button>
           <button className="cursor-pointer p-2 lg:hidden" aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></div>

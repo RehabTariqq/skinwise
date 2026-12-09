@@ -24,7 +24,7 @@ export default function Home() {
               {res.length ? res.map(r => <li key={r.href}><a href={r.href} className="flex justify-between px-4 py-2.5 text-sm hover:bg-sage-soft"><span>{r.label}</span><span className="text-ink/50">{r.sub}</span></a></li>)
                 : <li className="px-4 py-3 text-sm text-ink/60">No matches. Try “pimples” or “niacinamide”.</li>}</ul>}</div>
         </div>
-        <div className="self-end rounded-2xl bg-ivory p-5 text-ink"><p className="flex items-center gap-2 font-serif text-lg"><Sparkles size={18} className="text-coral" />Today’s tip</p>
+        <div className="self-end rounded-2xl bg-ivory p-5 text-ink"><p className="flex items-center gap-2 font-serif text-lg"><Sparkles size={18} className="text-sage" />Today’s tip</p>
           <p className="mt-2 text-sm text-ink/80">{tips[new Date().getDate() % tips.length]}</p>
           <a href="#/quiz" className="btn mt-4"><ClipboardList size={16} />Take the questionnaire</a></div>
       </section>
