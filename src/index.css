@@ -1,49 +1,35 @@
 @import "tailwindcss";
 @theme static {
-  --color-ivory:#f6edd9; --color-beige:#eadfc4; --color-sage:#5f593f; --color-sage-soft:#ebe0c6;
-  --color-rose:#8c6f4e; --color-rose-soft:#f1e2c5; --color-ink:#1d1a13; --color-line:#dccfae; --color-deep:#66603f;
-  --color-coral:#151515; --color-coral-soft:#efe3c8; --color-sun:#e7c48a; --color-sun-soft:#f6e6c3;
+  --color-ivory:#f6edd9; --color-beige:#ebdfc4; --color-sage:#5f593f; --color-sage-soft:#ebe0c6;
+  --color-rose:#8c6f4e; --color-rose-soft:#f1e2c5; --color-ink:#161512; --color-line:#d9ccae; --color-deep:#6a6347;
+  --color-coral:#141414; --color-coral-soft:#efe3c8; --color-sun:#e7c48a; --color-sun-soft:#f6e6c3;
   --color-surface:#fffaf0; --color-sun-ink:#6a4d17;
-  --font-serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --font-serif:"Cormorant Garamond",Georgia,serif;
 }
+*,*::before,*::after{border-radius:0!important}
 body{
   color:var(--color-ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;
-  background-color:#f3e6c9;
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='60' viewBox='0 0 180 60'%3E%3Cpath d='M0 30 Q22.5 6 45 30 T90 30 T135 30 T180 30' fill='none' stroke='%235f593f' stroke-opacity='.07' stroke-width='1.2'/%3E%3C/svg%3E"),
-    linear-gradient(165deg,#ebdfc3 0%,#f6edd9 38%,#f4dcb0 100%);
-  background-attachment:fixed;
+  background:linear-gradient(180deg,#f2e6cd 0%,#f6e8cb 45%,#f1d4a5 100%) fixed;
 }
 .dark{
   color-scheme:dark;
   --color-ivory:#1c1912; --color-beige:#2a261b; --color-sage:#d1c08a; --color-sage-soft:#332f20; --color-rose:#c9a877; --color-rose-soft:#3a3223;
-  --color-ink:#f3ead6; --color-line:#3d3727; --color-deep:#4a4630; --color-coral:#f3ead6; --color-coral-soft:#3a3223; --color-sun:#d9b374; --color-sun-soft:#3a3120;
+  --color-ink:#f3ead6; --color-line:#3d3727; --color-deep:#4f4a33; --color-coral:#f3ead6; --color-coral-soft:#3a3223; --color-sun:#d9b374; --color-sun-soft:#3a3120;
   --color-surface:#26221a; --color-sun-ink:#e8c98f;
 }
-.dark body{
-  background-color:#14120d;
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='60' viewBox='0 0 180 60'%3E%3Cpath d='M0 30 Q22.5 6 45 30 T90 30 T135 30 T180 30' fill='none' stroke='white' stroke-opacity='.04' stroke-width='1.2'/%3E%3C/svg%3E"),
-    linear-gradient(165deg,#14120d 0%,#1c1912 50%,#2a2316 100%);
-}
-:focus-visible{outline:2px solid var(--color-sage);outline-offset:2px}
-.hero{
-  position:relative;overflow:hidden;color:#f6edd9;
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='36' viewBox='0 0 120 36'%3E%3Cpath d='M0 18 Q15 2 30 18 T60 18 T90 18 T120 18' fill='none' stroke='%23f6edd9' stroke-opacity='.09' stroke-width='1.2'/%3E%3C/svg%3E"),
-    radial-gradient(circle at 88% 10%,rgba(231,196,138,.5),transparent 40%),
-    radial-gradient(circle at 6% 105%,rgba(246,237,217,.14),transparent 45%),
-    var(--color-deep);
-  box-shadow:0 24px 50px -28px rgba(60,50,25,.7);
-}
+.dark body{background:linear-gradient(180deg,#14120d 0%,#1c1912 55%,#2a2316 100%) fixed}
+:focus-visible{outline:2px solid var(--color-ink);outline-offset:2px}
+.olive{background:var(--color-deep);color:#f6edd9;box-shadow:0 9px 0 -3px rgba(0,0,0,.22)}
+.glass{background:rgba(255,255,255,.3);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(10px)}
+.dark .glass{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12)}
 @layer components{
- .card{@apply rounded-2xl border border-line bg-surface/55 p-5 backdrop-blur-[2px] transition duration-200 hover:-translate-y-0.5 hover:border-sage;box-shadow:0 10px 26px -16px rgba(80,60,20,.35)}
- .btn{@apply inline-flex cursor-pointer items-center gap-2 rounded-full bg-coral px-5 py-2.5 text-sm font-medium text-ivory hover:bg-coral/85}
- .btn-ghost{@apply inline-flex cursor-pointer items-center gap-2 rounded-full border border-line bg-surface/40 px-4 py-2 text-sm hover:bg-beige}
- .input{@apply w-full rounded-xl border border-line bg-surface px-4 py-2.5 text-sm text-ink outline-none focus:border-sage}
- .chip{@apply inline-block rounded-full bg-sage-soft px-3 py-1 text-xs text-sage}
- .h1{@apply font-serif text-4xl leading-tight tracking-tight md:text-6xl}
- .h2{@apply font-serif text-2xl leading-snug}
+ .card{@apply border border-line bg-white/35 p-5;}
+ .btn{@apply inline-flex cursor-pointer items-center justify-center gap-2 bg-coral px-6 py-3 text-sm font-medium text-ivory hover:opacity-85}
+ .btn-ghost{@apply inline-flex cursor-pointer items-center gap-2 border border-line bg-white/30 px-4 py-2 text-sm hover:bg-beige}
+ .input{@apply w-full border border-line bg-surface px-4 py-2.5 text-sm text-ink outline-none focus:border-ink}
+ .chip{@apply inline-block bg-sage-soft px-3 py-1 text-xs text-sage}
+ .h1{@apply font-serif text-5xl font-semibold leading-none tracking-tight md:text-7xl}
+ .h2{@apply font-serif text-3xl font-semibold leading-snug}
  .err{@apply mt-1 text-xs text-rose}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
