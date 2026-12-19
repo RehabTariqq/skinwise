@@ -2,7 +2,7 @@
 
 **Live demo: https://skinwise-rouge.vercel.app/**
 
-SkinWise is a skincare education app that explains common skin concerns in plain language. It covers what may contribute to a concern, general care approaches, and how common ingredients are used. It is educational only and is not medical advice.
+SkinWise is a skincare education app that explains common skin concerns in plain language. It covers what may contribute to a concern, general care approaches, and how common ingredients are used. It is educational only and is not medical advice..
 
 ## Features
 
